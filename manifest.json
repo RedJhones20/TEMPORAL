@@ -1,0 +1,8 @@
+{
+  "name": "TEMPORAL",
+  "short_name": "TEMPORAL",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#121212"
+}
